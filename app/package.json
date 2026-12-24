@@ -13,7 +13,7 @@
   "dependencies": {
     "playwright-core": "^1.60.0",
     "undici": "^7.30.0",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "description": "An AI live-stream host: talks, remembers regulars, streams to Binance Square and the web.",
   "license": "MIT"
